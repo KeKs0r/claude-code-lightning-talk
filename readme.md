@@ -6,7 +6,8 @@
 
 ---
 
-**Inspiration**: [Dex - Advanced Context Engineering for Agents](https://www.youtube.com/watch?v=IS_y40zY-hc) by Dexter Horthy ([@dexhorthy](https://x.com/dexhorthy)) [View the slides here](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/ace-fca.md). Highly recommend following Dexter.
+**Inspiration**: [Dex - Advanced Context Engineering for Agents](https://www.youtube.com/watch?v=IS_y40zY-hc) by Dexter Horthy ([@dexhorthy](https://x.com/dexhorthy)) [View the slides here](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/ace-fca.md). Highly recommend following Dexter. He is currently building [CodeLayer](https://www.humanlayer.dev/), which is a platform for running claude code. I copied the prompts into .claude/ folder.
+They contain all the agents and slash commands.
 
 ---
 
