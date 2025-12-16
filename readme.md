@@ -1,5 +1,6 @@
-# Me - Marc Höffl
+# Me
 
+- Marc Höffl [LinkedIn](https://www.linkedin.com/in/marchoeffl/)
 - CTO of numia.xyz (Blockchain Data Company)
 - YC Alum
 
